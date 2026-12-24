@@ -10,6 +10,14 @@
 
 A one-page A4 resume for new computer science graduates and junior developers. Projects come right after a compact education block, each with a one-line summary, a muted line of technologies and measurable results, followed by a short experience section, skills and certifications. One friendly geometric sans typeface, an electric blue accent, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for new computer science graduates and junior developers.
+
+## Keywords
+
+Launchpad resume template, Launchpad resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
